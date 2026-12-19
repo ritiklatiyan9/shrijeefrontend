@@ -101,11 +101,11 @@ function Footer() {
             </div>
             <div className="flex items-start space-x-2">
               <Phone size={16} className="mt-1 text-gray-300" />
-              <span>+91-724 878 3261</span>
+              <span>+91 9643635050</span>
             </div>
             <div className="flex items-start space-x-2">
               <Mail size={16} className="mt-1 text-gray-300" />
-              <span>info@shreejeerealestate.com</span>
+              <span>shreejeerealestate0009@gmail.com</span>
             </div>
           </div>
         </div>
